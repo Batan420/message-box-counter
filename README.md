@@ -1,2 +1,13 @@
-# message-box-counter
-A simple web app that features a real-time character counter for a text area. It updates dynamically as the user types, showing the number of characters used and remaining. Prevents typing beyond the limit and displays a warning message when the maximum character count is reached.
+# 🧮 Realtime Character Counter
+
+A simple and interactive web app that tracks the number of characters typed in a text area — **in real time**.  
+It displays both the number of characters used and the remaining ones, prevents typing beyond the limit, and shows a warning message when the character limit is reached.
+
+---
+
+## 🚀 Features
+
+- 📝 Real-time character counting as the user types  
+- 🚫 Prevents typing beyond a maximum limit (default: 200 characters)  
+- ⚠️ Displays a warning message when the limit is reached  
+- 💡 Clean, responsive design built with HTML, CSS, and JavaScript  
